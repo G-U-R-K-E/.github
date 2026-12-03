@@ -1,4 +1,4 @@
-# G-U-R-K-E
+# G.U.R.K.E - Gehalts- Und Rechnungs-Kalkulations-Engine
 
 Dieses Repository bündelt die Projektübersicht sowie gemeinsame GitHub-
 Beitragsregeln und Vorlagen. Die öffentliche Organisationsseite liegt unter
