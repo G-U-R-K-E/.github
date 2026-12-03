@@ -1,24 +1,19 @@
-## Change
+## Summary
 
-<!-- What changed and why? -->
-
-## Checklist
-
-- [ ] The affected repository's README and any local agent instructions were
-      reviewed.
-- [ ] Relevant tests or documentation checks were run.
-- [ ] If required by the affected repository, its `CHANGELOG.md` and
-      `docs/AGENT_CHANGELOG.md` were updated. The `.github` repository does not
-      maintain these project-specific changelogs.
-- [ ] Where a `CHANGELOG.md` is maintained, it lists the human prompt author's
-      GitHub account as contributor (not the AI).
-- [ ] No real personnel data, credentials, or local configuration was added.
-- [ ] Known limitations and checks not run are stated.
+<!-- Describe what changed and why. -->
 
 ## Checks
 
-<!-- List commands and results, including for documentation-only changes. -->
+<!-- List the exact commands run (e.g. ruff check, unittest/pytest) and their results. State explicitly if any checks were skipped. -->
+
+## Checklist
+
+- [ ] Code, comments, docstrings, and documentation are in clean English.
+- [ ] Formatting, lint checks, and tests pass for all modified files.
+- [ ] Central changelogs in `Documents/changelogs/` were updated for this task (or confirmed not applicable).
+- [ ] No real personal data, credentials, secrets, or generated database files were added.
+- [ ] Known limitations or follow-ups are noted below.
 
 ## Notes
 
-<!-- Related issue, reference case, or open question (optional). -->
+<!-- Optional: related issue, reference case, or open question. -->

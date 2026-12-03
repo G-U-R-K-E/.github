@@ -1,61 +1,26 @@
-<div align="center">
+# G.U.R.K.E
 
-<h1>G.U.R.K.E - Gehalts- Und Rechnungs-Kalkulations-Engine</h1>
+[![Python 3.11 | 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Ruff](https://img.shields.io/badge/Code%20Style-Ruff-261230?style=flat-square&logo=ruff&logoColor=white)](https://docs.astral.sh/ruff/)
+[![Status: In Development](https://img.shields.io/badge/Status-In%20Development-475569?style=flat-square)](https://github.com/G-U-R-K-E/Gurke-Deploy)
 
-<p><strong>Lohnverrechnung nachvollziehen. Software gemeinsam weiterentwickeln.</strong></p>
-<p>Eine lokale Lern- und Referenzanwendung für österreichische Lohnverrechnung mit sieben Wien-2026-Rechenfällen.</p>
+**Gehalts- Und Rechnungs-Kalkulations-Engine.** An Austrian payroll calculation and software engineering project verified against the seven Vienna 2026 reference cases.
 
-<p>
-<a href="https://www.python.org/"><img alt="Python 3.11 oder 3.12" src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white"></a>
-<a href="https://github.com/TomSchimansky/CustomTkinter"><img alt="CustomTkinter 5.2.2" src="https://img.shields.io/badge/CustomTkinter-5.2.2-2B2B2B"></a>
-<a href="https://www.sqlite.org/"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-Datenbank-003B57?logo=sqlite&logoColor=white"></a>
-<img alt="Projektstatus: In Entwicklung" src="https://img.shields.io/badge/Projektstatus-in%20Entwicklung-64748b">
-<img alt="Zielbild: Python API und React" src="https://img.shields.io/badge/Zielbild-Python%20API%20%2B%20React-6f42c1">
-</p>
+## Current State & Roadmap
 
-<p>
-<a href="https://github.com/G-U-R-K-E/Gurke-Deploy">Python-Ausgangsprojekt</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/G-U-R-K-E/Documents">Projektunterlagen</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/G-U-R-K-E/.github">GitHub-Vorlagen</a>
-</p>
+Right now, the project runs as a local Python desktop app using CustomTkinter and SQLite. It manages fictional employee master data and previews monthly payroll calculations using `Decimal` arithmetic with `ROUND_HALF_UP` rounding.
 
-</div>
+We are actively refactoring this baseline into a local web application with a FastAPI backend, React/TypeScript frontend, versioned REST API, historical payroll storage, and English/German UI support.
 
-## Die Idee
+## Repositories
 
-G.U.R.K.E macht die Grundlagen einer österreichischen Lohnverrechnung anhand
-konkreter Rechenfälle nachvollziehbar. Die sieben freigegebenen Beispiele für
-Wien 2026 dienen als gemeinsame fachliche Referenz für Entwicklung und Tests.
+| Repository | Contents |
+| --- | --- |
+| [Gurke-Deploy](https://github.com/G-U-R-K-E/Gurke-Deploy) | Application source code, tests, and local setup |
+| [Documents](https://github.com/G-U-R-K-E/Documents) | Engineering standards, project plans, Vienna 2026 reference PDFs, and central changelogs |
+| [.github](https://github.com/G-U-R-K-E/.github) | Organization profile, contribution guide, and pull request template |
 
-## Das Konzept
+## Disclaimer
 
-Der aktuelle Stand ist eine lokale Python-Desktopanwendung mit
-Tkinter/CustomTkinter und SQLite. Sie berechnet Referenzfälle als Vorschau;
-Abrechnungen werden noch nicht gespeichert.
-
-Als Projektziel ist eine lokal ausführbare Anwendung mit Python-Backend,
-React-Frontend, REST/JSON-Schnittstelle und historisierter Datenhaltung
-vorgesehen. Diese Zielarchitektur ist noch nicht umgesetzt.
-
-## Projektstruktur
-
-- [Gurke-Deploy](https://github.com/G-U-R-K-E/Gurke-Deploy) enthält das
-  Python-Ausgangsprojekt, Demo-Daten und Tests.
-- [Documents](https://github.com/G-U-R-K-E/Documents) enthält die
-  Projektbeschreibung und die fachlichen Referenzunterlagen.
-- [.github](https://github.com/G-U-R-K-E/.github) enthält die öffentliche
-  Projektübersicht und gemeinsame GitHub-Beitragsvorlagen.
-
-> [!NOTE]
-> Das Projekt befindet sich in Entwicklung und ist keine vollständige oder
-> produktive Lohnverrechnungssoftware.
-
-> [!TIP]
-> Für Installation, Start und Testaufrufe siehe das
-> [README im Gurke-Deploy-Repository](https://github.com/G-U-R-K-E/Gurke-Deploy#readme).
-
-> [!IMPORTANT]
-> React, REST-API und historische Abrechnungen gehören zum Zielbild, sind aber
-> im aktuellen Desktop-Ausgangsprojekt noch nicht enthalten.
+This is a student engineering project using fictional personnel data only. It is not production payroll software and does not provide tax or legal advice.
