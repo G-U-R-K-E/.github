@@ -24,7 +24,7 @@ Open [`Documents/gurke.code-workspace`](https://github.com/G-U-R-K-E/Documents/b
   - Work on topic branches (`feat/...`, `fix/...`, `refactor/...`, `docs/...`) and open pull requests into `main`.
   - Follow Conventional Commits. Make atomic checkpoint commits during larger tasks.
 - **Changelogs:** [`Documents/guidelines/changelog-policy.md`](https://github.com/G-U-R-K-E/Documents/blob/main/guidelines/changelog-policy.md)
-  - Contributor and AI agent changelogs live exclusively in `Documents/changelogs/` — do not create changelog files in `Gurke-Deploy` or `.github`.
+  - Contributor and AI agent changelogs live exclusively in `Documents/changelogs/`; do not create changelog files in `Gurke-Deploy` or `.github`.
   - Update changelogs once per completed task or session, referencing all relevant commit SHAs.
 
 ## Domain & Data Safety
