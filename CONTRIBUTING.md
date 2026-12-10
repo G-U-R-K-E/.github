@@ -17,6 +17,7 @@ Open [`Documents/gurke.code-workspace`](https://github.com/G-U-R-K-E/Documents/b
 
 ## Core Guidelines
 
+- **Project briefs:** Always read both [`Documents/Input/Verbesserte_Angabe.pdf`](https://github.com/G-U-R-K-E/Documents/blob/main/Input/Verbesserte_Angabe.pdf) (primary) and [`Documents/Input/LV_Projektbeschreibung_2026_2027.pdf`](https://github.com/G-U-R-K-E/Documents/blob/main/Input/LV_Projektbeschreibung_2026_2027.pdf) (original). Whenever information overlaps or differs between them, `Verbesserte_Angabe.pdf` takes precedence over `LV_Projektbeschreibung_2026_2027.pdf`.
 - **Coding & documentation standards:** [`Documents/guidelines/coding-standards.md`](https://github.com/G-U-R-K-E/Documents/blob/main/guidelines/coding-standards.md)
   - All internal documentation, code identifiers, comments, docstrings, commits, and changelogs are written in English.
   - Python formatting, linting, typing, and Google-style docstrings are enforced via `pyproject.toml` (Ruff) in `Gurke-Deploy`.
