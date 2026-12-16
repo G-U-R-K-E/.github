@@ -11,7 +11,7 @@
 
 Right now, the project runs as a local Python desktop app using CustomTkinter and SQLite. It manages fictional employee master data and previews monthly payroll calculations using `Decimal` arithmetic with `ROUND_HALF_UP` rounding.
 
-We are actively refactoring this baseline into a local web application with a FastAPI backend, React/TypeScript frontend, versioned REST API, historical payroll storage, and English/German UI support.
+We are refactoring this baseline into a containerized local web application with a FastAPI backend, React frontend, historized PostgreSQL database (7 tables), Docker Compose setup, role-based access control (Admin, Payroll, Employee), and PDF payroll reporting. The complete A1 project plan and all 16 technical diagrams live in [Documents](https://github.com/G-U-R-K-E/Documents).
 
 ## Repositories
 
